@@ -1,0 +1,13 @@
+{
+    "id": "68cfc311ccb2b9d26af169b2",
+    "name": "моя доска 123",
+    "closed": false,
+    "color": null,
+    "idBoard": "6308d7d986febd0264475d3e",
+    "pos": 524288,
+    "type": null,
+    "datasource": {
+        "filter": false
+    },
+    "limits": {}
+}
